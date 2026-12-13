@@ -1,0 +1,27 @@
+{
+  "name": "チョウサシュウケイ｜各種調査の数を学級・学年ごとに集めて合計",
+  "short_name": "チョウサシュウケイ",
+  "description": "学級：学年・組・在籍（男・女）を一度入れれば全部の調査で使う。調査：名前・締め切り・項目（数を入れる欄：例 自転車通学・朝食を食べない・スマホ所持）・単位、決まり（項目A＋項目B＝在籍、項目A ≦ 在籍 など）。入力：表に直接入れる（係が1",
+  "id": "/chousa-shuukei/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4338ca",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
